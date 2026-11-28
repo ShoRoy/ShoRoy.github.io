@@ -9,6 +9,11 @@ description: "Peer-reviewed journals, proceedings, preprints, and selected prese
   <a class="profile-badge" href="cv.html">Resume &rarr;</a>
 </div>
 
+## Preprint and Manuscript Under Review
+
+1. **Roy, S.** - *The Compiler May Read It, the Agent May Not: Keeping Part of a Research Code Away from a Coding Agent*, arXiv preprint, 2026; under review at **Computing in Science & Engineering**. [arXiv:2609.35557](https://arxiv.org/abs/2609.35557)
+2. **Roy, S.**, Seshadri, P., Nguyen, Y.T., Okafor, C., & Udaykumar, H.S. - *Simulation of Impact-to-Shock-to-Detonation in Multi-Material Mixtures Using Sharp-Interface Techniques*, submitted to **Shock Waves**, 2026.
+
 ## Peer-Reviewed Journals
 
 1. Beerman, J.T., **Roy, S.**, Udaykumar, H.S., Baek, S.S. - *Rethinking Network Depth: Physics-Aware Deformable Convolutions for Strategic Learning of Nonlinear Flow Dynamics*, **APL Machine Learning** 4(4), 046104, 2026. Open access. [doi:10.1063/5.0350030](https://doi.org/10.1063/5.0350030)
