@@ -36,7 +36,7 @@ My work spans solver development, microstructure-resolved DNS, HPC production ca
 
 ## Education
 
-**PhD, Mechanical Engineering** &mdash; University of Iowa, May 2025
+**PhD, Mechanical Engineering** &mdash; University of Iowa, May 2025 &middot; GPA 4.0/4.0
 Advisor: Prof. H.S. Udaykumar
 *Dissertation: "A versatile framework for high-fidelity computations of high-speed reactive multi-material dynamics."*
 
@@ -78,7 +78,7 @@ Model registry, provenance and lineage tracking, RAG over scientific data, multi
 ::: {.card}
 ### Open-source tools
 
-[**claude-docker-sandbox**](https://github.com/ShoRoy/claude-docker-sandbox) &mdash; a permission-scoped container that lets a coding agent work on IP-sensitive research code without reading the restricted parts; paper under review at *Computing in Science & Engineering* ([arXiv:2609.35557](https://arxiv.org/abs/2609.35557)). [**lit-fetch-ladder**](https://github.com/ShoRoy/lit-fetch-ladder) &mdash; a Claude Code plugin for agent-run literature surveys, open access first, library login only behind per-batch approval and caps. Merged upstream contribution to [zotero-mcp](https://github.com/54yyyu/zotero-mcp/pull/820) (WebDAV support, released in 0.17.1).
+[**claude-docker-sandbox**](https://github.com/ShoRoy/claude-docker-sandbox) &mdash; a permission-scoped container that lets a coding agent work on IP-sensitive research code without reading the restricted parts; paper under review at *Computing in Science & Engineering* ([arXiv:2609.35557](https://arxiv.org/abs/2609.35557)). [**lit-fetch-ladder**](https://github.com/ShoRoy/lit-fetch-ladder) &mdash; a Claude Code plugin for agent-run literature surveys, open access first, library login only behind per-batch approval and caps. Contributor to [zotero-mcp](https://github.com/54yyyu/zotero-mcp/commits?author=ShoRoy), an open-source MCP server for Zotero (6k+ GitHub stars): WebDAV attachment upload and setup support, released in v0.16.0 and v0.17.1.
 :::
 
 ::: {.card}
