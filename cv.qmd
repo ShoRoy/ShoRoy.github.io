@@ -5,7 +5,7 @@ description: "Education, awards, teaching, and a downloadable resume."
 
 ::: {.two-col}
 ::: {}
-I am a computational physicist and scientific machine learning researcher specializing in high-performance multi-physics simulation, energetic materials, shock physics, and physics-aware deep learning.
+I am a computational scientist and scientific machine learning researcher specializing in high-performance multi-physics simulation, energetic materials, shock physics, and physics-aware deep learning.
 
 My work spans solver development, microstructure-resolved DNS, HPC production campaigns, and simulation-grounded ML evaluation for energetic-material response under extreme loading.
 
