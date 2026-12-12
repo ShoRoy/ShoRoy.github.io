@@ -38,11 +38,16 @@ The research has connected simulation, experiment, and machine learning across U
 
 ## Three-minute primer
 
-For a non-specialist version of this research, the talk below was a 2024 finalist at the University of Iowa Graduate College Three Minute Thesis (3MT) &mdash; framed through a Coyote / Road Runner opening, an Angry-Birds analogy for microstructure-driven chain reactions, and a pivot from bulk field testing to high-performance simulation.
+In the Road Runner cartoons, the Coyote's plans always blow up in his face (in the 2026 film *Coyote vs. Acme*, he finally sues). It is funny on screen, but in real life an unexpected ignition can put people at risk. In my 2024 University of Iowa Three Minute Thesis (3MT) talk, which made the finals, I explain how computer simulations let me look inside energetic materials and study how their microscopic structure affects that risk.
+
+- **The puzzle.** Two pieces of the same material, struck the same way, can respond very differently. Why?
+- **The answer: microstructure.** The crystals, the binder that holds them and the small voids between them gather the energy of an impact into hot spots, and those spots decide whether a reaction fades out or spreads. It works like an Angry Birds game, where a shot at the tower can simply bounce off, or it can *set off* an angry bird, creating a cascading *outburst* that brings the whole structure down.
+- **The approach.** Large-scale tests record the outcome. My simulations resolve every crystal and void, so I can see how the outcome comes about.
+- **The takeaway.** Understanding the microstructure helps predict the risk of unintended ignition and can inform safety guidelines. Composition lists the ingredients; the microstructure is the recipe.
 
 ```{=html}
 <div class="video-facade-wrap">
-  <div class="video-facade" data-yt-id="Wb_TY-n2YGQ" role="button" tabindex="0" aria-label="Play three-minute talk: How NOT to trigger a detonation in energetic materials">
+  <div class="video-facade" data-yt-id="Wb_TY-n2YGQ" role="button" tabindex="0" aria-label="Play the three-minute talk">
     <img src="assets/3MT_poster.jpg" alt="Poster: How (NOT) to trigger a detonation in energetic materials - the microstructure holds the key. UIowa Graduate College Three Minute Thesis finalist, 2024.">
     <span class="play-icon" aria-hidden="true"></span>
   </div>

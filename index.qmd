@@ -101,9 +101,9 @@ Diffusion / U-Net / CycleGAN microstructure generation paired with high-fidelity
 ::: {.card .card-3mt}
 ### Three-minute talk
 
-![3MT poster: How (NOT) to trigger a detonation in energetic materials.](assets/3MT_poster.jpg)
+![Poster for the 2024 Three Minute Thesis talk.](assets/3MT_poster.jpg)
 
-UIowa Graduate College 3MT finalist (2024) &mdash; non-specialist take on the energetic-materials work.
+UIowa 3MT finalist (2024): how two materials &ndash; same chemical composition, different microscale structure &ndash; can respond very differently to dynamic loading.
 
 [Watch talk](research.html#three-minute-primer)
 :::
