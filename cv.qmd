@@ -5,9 +5,9 @@ description: "Education, awards, teaching, and a downloadable resume."
 
 ::: {.two-col}
 ::: {}
-I am a computational scientist and scientific machine learning researcher specializing in high-performance multi-physics simulation, energetic materials, shock physics, and physics-aware deep learning.
+I am a computational scientist and scientific machine learning researcher working on multiphysics solvers, GPU and high-performance computing, and physics-aware machine learning.
 
-My work spans solver development, microstructure-resolved DNS, HPC production campaigns, and simulation-grounded ML evaluation for energetic-material response under extreme loading.
+My work spans solver development, production simulation campaigns on large HPC systems, the benchmarks that neural surrogates are judged against, and, more recently, GPU porting and agentic workflows for simulation. The applications so far have been high-speed flows and material response under extreme loading.
 
 <div class="actions">
   <a class="button primary" href="assets/Resume.pdf" download="Resume_SRoy.pdf">Download Resume</a>
@@ -18,11 +18,11 @@ My work spans solver development, microstructure-resolved DNS, HPC production ca
 ::: {.callout}
 ### Current Focus
 
-- Shock-to-detonation simulation
-- Energetic-material microstructures
-- Physics-aware surrogate modeling
-- HPC-scale DNS and validation
-- Scientific AI workflows
+- GPU porting and scaling of multiphysics solvers
+- Physics-aware surrogate modeling and its benchmarks
+- Agentic workflows for simulation
+- Microstructure-resolved simulation
+- Verification and validation at HPC scale
 :::
 :::
 
