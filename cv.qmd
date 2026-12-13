@@ -64,15 +64,9 @@ Advisors: Prof. Santanu Ghosh & Prof. G. Rajesh
 
 ::: {.grid}
 ::: {.card}
-### LLM-augmented research workflow
+### Agentic research workflows
 
-GitHub Copilot CLI and VS Code agent mode (Claude, GPT) for code review and scheme prototyping; repo-scoped agents, version-controlled prompts and session transcripts, reproducible markdown&rarr;DOCX pipelines.
-:::
-
-::: {.card}
-### Scientific MLOps practice
-
-Model registry, provenance and lineage tracking, RAG over scientific data, multi-agent orchestration for parallel research threads (literature triage, comparative-method research, build-script generation).
+Claude Code with custom skills, hooks and MCP servers; least-privilege permission policies and guard hooks for agents that build and run codes on HPC systems; agent-assisted literature work, from acquisition and semantic search over a paper library to systematic surveys with independent multi-agent reviews and per-reference provenance; a prototype agentic simulation workflow (LLM agents on ALCF inference endpoints); durable context across sessions (versioned conversation threads, structured notes, reusable skills).
 :::
 
 ::: {.card}
