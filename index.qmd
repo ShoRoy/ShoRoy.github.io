@@ -35,11 +35,11 @@ image: assets/og-card.png
 :::
 
 ::: {.focus-strip .focus-strip-5}
-<div>Multi-physics modeling</div>
-<div>Sharp-interface multi-material methods</div>
-<div>Production HPC campaigns</div>
-<div>Physics-aware deep learning</div>
-<div>Microstructure-to-response modeling</div>
+<div>Multiphysics solver development</div>
+<div>GPU &amp; high-performance computing</div>
+<div>Physics-aware machine learning</div>
+<div>Agentic workflows for simulation</div>
+<div>Verification &amp; validation</div>
 :::
 
 ::: {.feature}
