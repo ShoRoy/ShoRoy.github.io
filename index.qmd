@@ -18,9 +18,9 @@ image: assets/og-card.png
 </h1>
 ```
 
-<p class="hero-tagline">Computational scientist integrating multi-physics modeling and physics-aware ML into frameworks for materials modeling and discovery.</p>
+<p class="hero-tagline">Computational scientist working on multiphysics solvers, high-performance computing and physics-aware machine learning.</p>
 
-<p class="dek dek-justified">I'm a postdoctoral researcher specializing in shock physics, energetic materials, and physics-aware deep learning. My work spans high-fidelity finite-volume and sharp-interface solver development, production-scale simulation campaigns on DoD HPC systems, and the design of validation benchmarks and surrogate models that connect material microstructure, hotspot dynamics, and continuum response under extreme loading.</p>
+<p class="dek dek-justified">I build and validate simulation software at scale and connect it with machine learning. I come from more than ten years of hands-on scientific coding, developing and extending finite-volume solvers for CFD and for multiphysics, multicomponent flows. The largest campaigns I ran with them reached 140 million cells on 7,000 cores. Now I design the benchmarks that physics-aware neural surrogates must pass, port and scale our solver on GPUs, and build agentic workflows around simulation. The applications so far have been high-speed flows and material response under extreme loading, but the methods carry to other multiphysics problems.</p>
 
 <div class="actions">
   <a class="button primary" href="projects/index.qmd">View projects</a>
