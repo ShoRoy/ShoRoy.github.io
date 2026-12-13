@@ -25,6 +25,7 @@ description: "Peer-reviewed journals, proceedings, preprints, and selected prese
 7. **Roy, S.**, Subramaniam, K., Ghosh, S. - *Positioning of Normal Shock in a Novel Constant-Area Test Section: A Numerical Study*, **AIAA Journal** 57(12), 5582-5587, 2019. [doi:10.2514/1.J057834](https://doi.org/10.2514/1.J057834)
 8. **Roy, S.**, Gopalapillai, R. - *An Analytical Model for Asymmetric Mach Reflection Configuration in Steady Flows*, **Journal of Fluid Mechanics** 863, 242-268, 2019. [doi:10.1017/jfm.2018.945](https://doi.org/10.1017/jfm.2018.945)
 
+## Conference Proceedings
 
 9. **Roy, S.**, Rajesh, G. - *Analytical Prediction of Mach Stem Height for Asymmetric Wedge Reflection in 2-D Steady Flows*, **31st International Symposium on Shock Waves 1**, Springer, Cham, 2019. [doi:10.1007/978-3-319-91020-8_102](https://doi.org/10.1007/978-3-319-91020-8_102)
 10. Sahoo, A., Ghosh, S., & **Roy, S.** - *Transonic flow past a porous medium: effect of porosity*, **AIAA Aviation 2019 Forum**, AIAA 2019-3076, 2019. [doi:10.2514/6.2019-3076](https://doi.org/10.2514/6.2019-3076)
