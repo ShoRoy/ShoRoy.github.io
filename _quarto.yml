@@ -18,6 +18,15 @@ project:
     - "assets/Highres_crystal.jpg"
     - "assets/DNS_PBX.mp4"
     - "assets/shock-pore-collapse.mp4"
+    - "assets/impact-3d-cutaway.mp4"
+    - "assets/impact-3d-cutaway-poster.jpg"
+    - "assets/impact-2d-3d-refinement.mp4"
+    - "assets/impact-2d-3d-refinement-poster.jpg"
+    - "assets/taylor-bar-profiles.png"
+    - "assets/taylor-rod-3d.mp4"
+    - "assets/taylor-rod-3d-poster.jpg"
+    - "assets/taylor-two-rods-3d.mp4"
+    - "assets/taylor-two-rods-3d-poster.jpg"
 
 website:
   title: "Computational scientist and SciML researcher · IIHR"

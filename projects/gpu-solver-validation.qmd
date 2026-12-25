@@ -1,0 +1,185 @@
+---
+title: "GPU Validation of a New AMReX-Based Multiphysics Solver"
+label: "Scientific software · GPU, AMReX, validation"
+summary: "A new AMReX-based multiphysics solver brought up on the GPU systems of the Argonne Leadership Computing Facility, and checked against its CPU results and two published impact benchmarks in 2-D and 3-D."
+css: gpu-solver-validation.css
+---
+
+::::::: {.vp}
+
+::: {.dek}
+A new AMReX-based multiphysics solver brought up on the GPU systems of the Argonne Leadership Computing Facility (ALCF), and checked against its CPU results and two published impact benchmarks in 2-D and 3-D.
+:::
+
+```{=html}
+<div class="media w-hero">
+<video controls preload="none" playsinline poster="../assets/impact-3d-cutaway-poster.jpg" aria-label="Three-dimensional simulation of an aluminum sphere striking an aluminum target at 5 km/s, one quarter cut away, target colored by plastic strain, from impact to 100 microseconds.">
+  <source src="../assets/impact-3d-cutaway.mp4" type="video/mp4">
+</video>
+<div class="caption">Aluminum sphere striking an aluminum target at 5 km/s, computed in full 3-D on eight Polaris GPUs. One quarter is cut away. The target is colored by equivalent plastic strain and the impactor is gray.</div>
+</div>
+
+<div class="stats">
+<div><strong>10<sup>&minus;10</sup></strong><span>GPU against CPU agreement on one&#8209;step probe cases</span></div>
+<div><strong>0.4&nbsp;% and 2.4&nbsp;%</strong><span>3&#8209;D crater depth and diameter against the published values</span></div>
+<div><strong>26.5 million</strong><span>cells in the largest 3&#8209;D Taylor-bar run, on eight GPUs</span></div>
+<div><strong>132 node-hours</strong><span>for the 3&#8209;D impact run with mesh refinement</span></div>
+</div>
+```
+
+:::: {.row-text}
+::: {.row-head}
+## Role
+:::
+::: {.row-body}
+Principal Investigator of the ALCF Director's Discretionary allocation that these runs use (5,000 node-hours on Aurora, 1,000 on Polaris).
+:::
+::::
+
+:::: {.row-text}
+::: {.row-head}
+## Problem
+:::
+::: {.row-body}
+Our group's production solver for dynamic material response runs on CPUs. Its successor, a new solver built on [AMReX](https://amrex-codes.github.io/amrex/), is meant for GPU systems. Before it carries production work it has to give the same answers on GPUs as on CPUs, and it has to reproduce known results in 3-D at a known cost.
+:::
+::::
+
+:::: {.row-text}
+::: {.row-head}
+## Technical Approach
+:::
+::: {.row-body}
+- I wrote the build routes for Polaris (CUDA, NVIDIA A100 GPUs) and for Aurora (CPUs as of now). The 2-D and 3-D regression suites pass on the Polaris GPUs, and the 2-D suites pass on Aurora.
+- The first GPU runs gave wrong answers that repeated from run to run. I traced them to device code in a third-party linear-algebra library. With the fix, one-step probe cases agree with the CPU results to 10<sup>&minus;10</sup> and the GPU suites pass.
+- I then ran two impact benchmarks from the literature in 2-D and in 3-D, with adaptive mesh refinement where the grid had to be finer.
+:::
+::::
+
+:::: {.row-text}
+::: {.row-head}
+## Scale and Constraints
+:::
+::: {.row-body}
+| 3-D run | Cells | Polaris nodes | Node-hours |
+|---|---|---|---|
+| Taylor bar, one rod | 13.6&nbsp;million | 1 | 5 |
+| Taylor bar, two rods in contact | 26.5&nbsp;million | 2 | 18 |
+| Hypervelocity impact, one level of refinement | 24&nbsp;million (base) | 2 | 132 |
+
+A Polaris node carries four A100 GPUs with 40 GB each. The one-rod run gave 2.3 million cell updates per second per GPU, and about 6.7 million cells fit on one GPU. The impact case in 2-D takes 2.6 node-hours. The GPU runs are CUDA only.
+:::
+::::
+
+::: {.section-head}
+## Validation
+:::
+
+::::::: {.band}
+:::::: {.case style="--media: 350px;"}
+::::: {.case-text}
+### Taylor bar
+
+A copper rod (3.2 mm radius, 32.4 mm long) strikes a rigid, frictionless wall at 227 m/s, and its shape is compared at 80 &micro;s with the values tabulated in [Zhu and Cescotto (1995)](#references).
+
+| | Length (mm) | Foot radius (mm) |
+|---|---|---|
+| Tabulated reference codes, 2-D / 3-D | 21.47&nbsp;/&nbsp;21.47 | 7.13&nbsp;/&nbsp;7.03 |
+| New solver, 2-D, 0.1 mm grid | 21.13 | 7.66 |
+| New solver, 2-D, 0.05 mm refined to 0.025 mm | 21.34 | 7.34 |
+| New solver, 3-D, 0.1 mm grid | 21.19 | 7.54 |
+
+The 3-D rod is 1.3&nbsp;% short and its foot is 7&nbsp;% wide against the 3-D reference. In 2-D, refining the grid brings the length within 0.6&nbsp;% and the foot within 3&nbsp;%.
+:::::
+::::: {.case-media}
+```{=html}
+<div class="media">
+<video controls preload="none" playsinline poster="../assets/taylor-rod-3d-poster.jpg" aria-label="Three-dimensional simulation of a copper rod striking a rigid wall at 227 m/s, colored by equivalent plastic strain, from impact to 80 microseconds.">
+  <source src="../assets/taylor-rod-3d.mp4" type="video/mp4">
+</video>
+<div class="caption">One rod on a rigid wall, full 3-D, colored by equivalent plastic strain.</div>
+</div>
+```
+:::::
+::::::
+
+```{=html}
+<div class="media w-plot">
+<img src="../assets/taylor-bar-profiles.png" alt="Line plot of the deformed copper rod profiles at 80 microseconds with two zoomed panels, one of the rod top and one of the foot. The refined 2-D profile lies closest to the reference length and foot radius.">
+<div class="caption">Rod profiles at 80 &micro;s, for one rod on a rigid wall and for two rods in contact. The gray line is the 2-D reference value tabulated in Zhu and Cescotto (1995), and the gray band is the spread of their own elements.</div>
+</div>
+<div class="media w-wide">
+<video controls preload="none" playsinline poster="../assets/taylor-two-rods-3d-poster.jpg" aria-label="Three-dimensional simulation of two copper rods meeting end to end, each at 227 m/s, colored by equivalent plastic strain, from contact to 80 microseconds.">
+  <source src="../assets/taylor-two-rods-3d.mp4" type="video/mp4">
+</video>
+<div class="caption">Two copper rods meeting at 227 m/s each, full 3-D. The wall is replaced by contact between the rods.</div>
+</div>
+```
+:::::::
+
+::::::: {.band}
+:::::: {.case .media-first style="--media: 520px;"}
+::::: {.case-media}
+```{=html}
+<div class="media">
+<video controls preload="none" playsinline poster="../assets/impact-2d-3d-refinement-poster.jpg" aria-label="Side-by-side comparison of the 2-D and 3-D impact simulations with the refined grid boxes outlined, from impact to 100 microseconds.">
+  <source src="../assets/impact-2d-3d-refinement.mp4" type="video/mp4">
+</video>
+<div class="caption">The impact in 2-D (left, mirrored) and in 3-D (right). The outlined boxes show where the grid is refined from 0.2 to 0.1 mm as the crater grows.</div>
+</div>
+```
+:::::
+::::: {.case-text}
+### Hypervelocity impact
+
+A 6.35 mm aluminum sphere strikes an aluminum target at 5 km/s, the constant-strength case of [Stickle et al. (2020)](#references). The crater is compared at 100 &micro;s with the CTH hydrocode result published there.
+
+| | Depth (cm) | Diameter (cm) |
+|---|---|---|
+| CTH, published | 1.25 | 2.37 |
+| New solver, 2-D | 1.245 | 2.33 |
+| New solver, 3-D | 1.245 | 2.31 |
+
+The 3-D crater is within 0.4&nbsp;% of the published depth and 2.4&nbsp;% of the published diameter. Both runs use mesh refinement.
+:::::
+::::::
+:::::::
+
+:::: {.row-text style="margin-top: 4.5rem;"}
+::: {.row-head}
+## Outcome
+:::
+::: {.row-body}
+- The solver passes its 2-D and 3-D regression suites on Polaris GPUs and has run both benchmarks in full 3-D, with the differences from the published values given above.
+- Current work under the allocation is the scaling of the interface treatment on Polaris and the GPU path on Aurora.
+:::
+::::
+
+:::: {.row-text .refs}
+::: {.row-head}
+## References
+:::
+::: {.row-body}
+1. Zhu, Y. Y., and Cescotto, S. (1995). Unified and mixed formulation of the 4-node quadrilateral elements by assumed strain method: Application to thermomechanical problems. *International Journal for Numerical Methods in Engineering*, 38(4), 685&ndash;716. [doi:10.1002/nme.1620380411](https://doi.org/10.1002/nme.1620380411)
+2. Stickle, A. M., Bruck Syal, M., Cheng, A. F., Collins, G. S., Davison, T. M., Gisler, G., G&uuml;ldemeister, N., Heberling, T., Luther, R., Michel, P., Miller, P., Owen, J. M., Rainey, E. S. G., Rivkin, A. S., Rosch, T., and W&uuml;nnemann, K. (2020). Benchmarking impact hydrocodes in the strength regime: Implications for modeling deflection by a kinetic impactor. *Icarus*, 338, 113446. [doi:10.1016/j.icarus.2019.113446](https://doi.org/10.1016/j.icarus.2019.113446)
+:::
+::::
+
+```{=html}
+<script>
+document.querySelectorAll(".vp video").forEach(function (v) {
+  var box = document.createElement("div"), b = document.createElement("button");
+  box.className = "player";
+  v.parentNode.insertBefore(box, v);
+  box.appendChild(v);
+  b.type = "button";
+  b.setAttribute("aria-label", "Play movie");
+  b.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>';
+  v.controls = false;
+  b.addEventListener("click", function () { v.controls = true; b.remove(); v.play(); });
+  box.appendChild(b);
+});
+</script>
+```
+
+:::::::
